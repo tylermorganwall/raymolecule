@@ -36,6 +36,8 @@ navbar:
     - icon: fa-file-code-o
       text: "functions"
       href: reference/index.html
+    - text: Coverage
+      href: coverage/index.html
     - icon: fa-github fa-lg
       text: "GitHub"
       href: https://github.com/tylermorganwall/raymolecule

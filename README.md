@@ -12,6 +12,7 @@ output: github_document
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/tylermorganwall/raymolecule/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/tylermorganwall/raymolecule/actions/workflows/R-CMD-check.yaml)
+[![Test coverage](https://www.raymolecule.com/coverage/coverage.svg)](https://www.raymolecule.com/coverage/index.html)
 <!-- badges: end -->
 
 `raymolecule` is an R package to parse and render molecules in 3D. Rendering is powered by two packages: [rayrender](https://www.rayrender.net/) package, a pathtracer for R, and [rayvertex](https://www.rayvertex.com/), a rasterizer for R. `raymolecule` supports SDF (structure-data file) and PDB (Protein Data Bank) files and can render atom/bond models, ligand overlays, and protein ribbon cartoons.
