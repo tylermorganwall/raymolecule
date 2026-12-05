@@ -65,7 +65,8 @@ jobs:
     name: Build pkgdown site with coverage
     needs: coverage
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # The full-size reference renders can take over an hour.
+    timeout-minutes: 120
     outputs:
       artifact-id: ${{ steps.site-artifact.outputs.artifact-id }}
     steps:
